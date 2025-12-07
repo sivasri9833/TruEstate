@@ -278,19 +278,19 @@ npm run build
 
 ## Features
 
-✅ Full-text search with debouncing
-✅ Multi-select filters
-✅ Range filters (age, date)
-✅ Sorting on multiple fields
-✅ Pagination with navigation
-✅ URL state management
-✅ Responsive design
-✅ Loading and empty states
-✅ Error handling
-✅ Clean architecture
-✅ Production-ready code
+Full-text search with debouncing
+Multi-select filters
+Range filters (age, date)
+Sorting on multiple fields
+Pagination with navigation
+URL state management
+Responsive design
+Loading and empty states
+Error handling
+Clean architecture
+ Production-ready code
 
-## License
 
-ISC
+
+
 
