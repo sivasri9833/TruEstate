@@ -274,7 +274,7 @@ npm run build
 - `PORT` - Server port (default: 3001)
 
 **Frontend:**
-- `VITE_API_URL` - Backend API URL (default: http://localhost:3001/api)
+- `VITE_API_URL` - Backend API URL (https://truestate-backend-s683.onrender.com)
 
 ## Features
 
